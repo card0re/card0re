@@ -4,9 +4,9 @@ I write backends in Go. Lately I've also been building a desktop app in Rust.
 
 ### [Synapse](https://github.com/card0re/synapse) · [synapse.tel](https://synapse.tel)
 
-A skill exchange where you pay with time: teach for an hour, get 60 minutes to spend on someone else's lesson. Live, in Ukrainian.
+A site where people teach each other and pay with time instead of money. Teach for an hour and you can spend that hour learning something from someone else. It's in Ukrainian.
 
-Minutes are frozen while a lesson is pending and move in one database transaction. If nobody confirms the lesson, it settles by itself after 48 hours. Go, Postgres, WebSocket chat, a Telegram bot and React, on Cloud Run.
+I built it with Go, Postgres and React, and it runs on Cloud Run. There's a chat, and a Telegram bot for login and lesson reminders. When you book a lesson, the minutes are held until it's over, so you can't spend them twice.
 
 ### [Sound](https://github.com/card0re/Sound)
 
